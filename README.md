@@ -2,6 +2,10 @@
 
 Real-time fraud detection system for UPI transactions using Random Forest ML and Firebase integration.
 
+[![Watch the Demo Video](https://img.youtube.com/vi/xV30pIsWXLg/0.jpg)](https://youtu.be/xV30pIsWXLg)
+
+> **Note**: If the video doesn't play above, you can [view it directly here](./SystemDesignDiagrams/demo.mp4)
+
 ## 🚀 Features
 
 - **AI Fraud Detection**: Random Forest model analyzing 22+ transaction parameters
@@ -100,5 +104,3 @@ Transaction Amount, Frequency, Recipient Verification Status, Blacklist Status, 
 - CORS enabled for secure cross-origin requests
 
 **Note**: Ensure Firebase credentials are configured before running the frontend. Train the Random Forest model using notebooks in `AI_model_Py_Scripts/` if `best_rf_model (1).pkl` is missing.
-
-
